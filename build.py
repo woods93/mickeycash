@@ -180,8 +180,6 @@ PAGE = f'''<!DOCTYPE html>
       </p>
     </div>
   </div>
-  <h3>Also appears on</h3>
-  <p><em>Mighty</em> — Ty Smth feat. ZellBo &amp; Mickey Cash (2020)</p>
 </section>
 
 <section id="press">
